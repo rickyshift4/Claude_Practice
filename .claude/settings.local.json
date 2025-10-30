@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm cache clean:*)",
+      "Bash(chmod:*)",
+      "Bash(node --version)",
+      "Bash(npm --version:*)",
+      "Read(//Users/RickyLiu/Documents/**)",
+      "Bash(./setup-vite.sh:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npm start)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill -9)",
+      "Bash(PORT=3001 npm start)",
+      "Bash(git init:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
